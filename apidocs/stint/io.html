@@ -16,10 +16,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.2.12">
+<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.4.2">
 
 <!-- JS -->
-<script type="text/javascript" src="../dochack.js?v=2.2.12"></script>
+<script type="text/javascript" src="../dochack.js?v=2.4.2"></script>
 </head>
 <body>
   <div class="document" id="documentId">
@@ -31,28 +31,34 @@
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../theindex.html">Index</a></li>
+</ul>
+
+</div>
+
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
+
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
+
     <ul class="simple simple-toc" id="toc-list">
   <li>
   <a class="reference reference-toplevel" href="#6" id="56">Imports</a>
@@ -204,7 +210,7 @@
 
   </div>
   <div class="nine columns" id="content">
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L1" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
     <div id="tocRoot"></div>
@@ -225,7 +231,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L368" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L368" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L368" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -238,7 +244,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L491" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L491" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L491" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -262,7 +268,7 @@
 <li>(2.uint128)^64 + 1 will be 0100000001000000</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L378" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L378" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L378" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -276,7 +282,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L322" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L322" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L322" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -289,7 +295,7 @@
   <dd>
     
     Convert an hex string to the corresponding unsigned integer.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L318" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L318" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L318" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -303,7 +309,7 @@
   <dd>
     
     Convert an hex string to the corresponding unsigned integer.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L325" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L325" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L325" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -317,7 +323,7 @@
   <dd>
     
     Parse a string and store the result in a <a class="reference external" href="private/datatypes.html#StInt">StInt[bits]</a> or <a class="reference external" href="private/datatypes.html#StUint">StUint[bits]</a>.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L281" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L281" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L281" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -328,7 +334,7 @@
   <dd>
     
     Parse a string and store the result in a <a class="reference external" href="private/datatypes.html#StInt">StInt[bits]</a> or  <a class="reference external" href="private/datatypes.html#StUint">StUint[bits]</a>.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L258" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L258" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L258" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -349,7 +355,7 @@
 <ul class="simple"><li>A signed integer of the same size with <tt class="docutils literal"><span class="pre"><span class="Identifier">bits</span></span></tt> bits</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L450" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L450" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L450" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -370,7 +376,7 @@
 <ul class="simple"><li>A signed integer of the same size with <tt class="docutils literal"><span class="pre"><span class="Identifier">bits</span></span></tt> bits</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L463" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L463" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L463" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -391,7 +397,7 @@
 <ul class="simple"><li>A unsigned integer of the same size with <tt class="docutils literal"><span class="pre"><span class="Identifier">bits</span></span></tt> bits</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L402" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L402" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L402" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -412,7 +418,7 @@
 <ul class="simple"><li>A unsigned integer of the same size with <tt class="docutils literal"><span class="pre"><span class="Identifier">bits</span></span></tt> bits</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L425" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L425" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L425" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -427,7 +433,7 @@
     <p>Signed int to signed int conversion.</p>
 <p>Will raise exception if input does not fit into destination.</p>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L162" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L162" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L162" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -440,7 +446,7 @@
     <p>Signed int to unsigned int conversion.</p>
 <p>Will raise exception if input does not fit into destination.</p>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L191" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L191" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L191" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -451,7 +457,7 @@
   <dd>
     
     Converts an integer to an arbitrary precision signed integer.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L62" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L62" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L62" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -467,7 +473,7 @@
     <p>Signed int to unsigned int conversion.</p>
 <p>Bigger to smaller bits conversion, the result is truncated.</p>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L147" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L147" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L147" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -481,7 +487,7 @@
 <p>Smaller to bigger bits conversion will have the same value.</p>
 <p>Bigger to smaller bits conversion, the result is truncated.</p>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L134" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L134" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L134" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -492,7 +498,7 @@
   <dd>
     
     Converts an integer to an arbitrary precision integer.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L54" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L54" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L54" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -505,7 +511,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L44" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L44" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L44" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -518,7 +524,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L77" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L77" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L77" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -529,7 +535,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L80" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L80" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L80" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -554,7 +560,7 @@
 <ul class="simple"><li>a big-endian array of the same size</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L412" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L412" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L412" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -570,7 +576,7 @@
     <p>Convert to a hex string. Output is considered a big-endian base 16 string.</p>
 <p>Leading zeros are stripped. Use dumpHex instead if you need the in-memory representation.</p>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L371" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L371" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L371" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -589,7 +595,7 @@
 <li>if not base 10, they are returned raw in two-complement form.</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L356" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L356" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L356" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -605,7 +611,7 @@
 <li>if not base 10, they are returned raw in two-complement form.</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L329" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L329" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L329" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -622,7 +628,7 @@
 <p>For unsigned result type, result is modulo <tt class="docutils literal"><span class="pre"><span class="DecNumber">2</span><span class="Operator">^</span><span class="Punctuation">(</span><span class="Identifier">sizeof</span> <span class="Identifier">T</span> <span class="Keyword">in</span> <span class="Identifier">bit</span><span class="Punctuation">)</span></span></tt>.</p>
 <p>For signed result type, result is undefined if input does not fit in the target type.</p>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L103" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L103" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L103" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -636,7 +642,7 @@
 <p>For unsigned result type, result is modulo <tt class="docutils literal"><span class="pre"><span class="DecNumber">2</span><span class="Operator">^</span><span class="Punctuation">(</span><span class="Identifier">sizeof</span> <span class="Identifier">T</span> <span class="Keyword">in</span> <span class="Identifier">bit</span><span class="Punctuation">)</span></span></tt>.</p>
 <p>For signed result type, result is undefined if input does not fit in the target type.</p>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L89" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L89" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L89" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -655,7 +661,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L40" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L40" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L40" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -668,7 +674,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L460" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L460" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L460" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -678,7 +684,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L422" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L422" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L422" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -691,7 +697,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L483" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L483" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L483" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -701,7 +707,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L445" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L445" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L445" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -714,7 +720,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L26" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L26" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L26" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -727,7 +733,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L30" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L30" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L30" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -740,7 +746,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L34" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L34" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L34" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -764,7 +770,7 @@
 <ul class="simple"><li>a little-endian array of the same size</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L473" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L473" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L473" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -785,7 +791,7 @@
 <ul class="simple"><li>a little-endian array of the same size</li>
 </ul>
 
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L435" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L435" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L435" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -798,7 +804,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/io.nim#L37" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/io.nim#L37" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/io.nim#L37" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -811,7 +817,7 @@
 <div class="section" id="19">
   <h1><a class="toc-backref" href="#19">Exports</a></h1>
   <dl class="item">
-    <a href="endians2.html#fromBytes,typedesc[StUint[bits]],openArray[byte],Endianness"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytes,typedesc[StInt[bits]],openArray[byte],Endianness"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StUint[bits]],openArray[byte]"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#toBytesBE,StUint[bits]"><span class="Identifier">toBytesBE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StUint[bits]],openArray[byte]"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StUint[bits]],array[,byte]"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#toBytesLE,StUint[bits]"><span class="Identifier">toBytesLE</span></a>, <a href="endians2.html#toBytes,StUint[bits],Endianness"><span class="Identifier">toBytes</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StInt[bits]],openArray[byte]"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StInt[bits]],openArray[byte]"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#toBytesLE,StInt[bits]"><span class="Identifier">toBytesLE</span></a>, <a href="endians2.html#toBytes,StInt[bits],Endianness"><span class="Identifier">toBytes</span></a>, <a href="endians2.html#toBytesBE,StInt[bits]"><span class="Identifier">toBytesBE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StUint[bits]],array[,byte]"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytes,typedesc[StUint[bits]],array[,byte],Endianness"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytes,typedesc[StUint[bits]],openArray[byte],Endianness_2"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytes,typedesc[StUint[bits]],array[,byte],Endianness_2"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytes,typedesc[StInt[bits]],openArray[byte],Endianness_2"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#toBytes,StUint[bits],Endianness_2"><span class="Identifier">toBytes</span></a>, <a href="endians2.html#toBytes,StInt[bits],Endianness_2"><span class="Identifier">toBytes</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StUint[bits]],array[,byte]_2"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StUint[bits]],openArray[byte]_2"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StInt[bits]],openArray[byte]_2"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#toBytesLE,StUint[bits]_2"><span class="Identifier">toBytesLE</span></a>, <a href="endians2.html#toBytesLE,StInt[bits]_2"><span class="Identifier">toBytesLE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StUint[bits]],openArray[byte]_2"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StUint[bits]],array[,byte]_2"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StInt[bits]],openArray[byte]_2"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#toBytesBE,StUint[bits]_2"><span class="Identifier">toBytesBE</span></a>, <a href="endians2.html#toBytesBE,StInt[bits]_2"><span class="Identifier">toBytesBE</span></a>
+    <a href="endians2.html#fromBytes,typedesc[StUint[bits]],openArray[byte],Endianness"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytes,typedesc[StUint[bits]],array[,byte],Endianness"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytes,typedesc[StInt[bits]],openArray[byte],Endianness"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StUint[bits]],openArray[byte]"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StUint[bits]],array[,byte]"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StInt[bits]],openArray[byte]"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StUint[bits]],openArray[byte]"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StUint[bits]],array[,byte]"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StInt[bits]],openArray[byte]"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#toBytes,StUint[bits],Endianness"><span class="Identifier">toBytes</span></a>, <a href="endians2.html#toBytes,StInt[bits],Endianness"><span class="Identifier">toBytes</span></a>, <a href="endians2.html#toBytesBE,StUint[bits]"><span class="Identifier">toBytesBE</span></a>, <a href="endians2.html#toBytesBE,StInt[bits]"><span class="Identifier">toBytesBE</span></a>, <a href="endians2.html#toBytesLE,StUint[bits]"><span class="Identifier">toBytesLE</span></a>, <a href="endians2.html#toBytesLE,StInt[bits]"><span class="Identifier">toBytesLE</span></a>, <a href="endians2.html#fromBytes,typedesc[StUint[bits]],openArray[byte],Endianness_2"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytes,typedesc[StUint[bits]],array[,byte],Endianness_2"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#fromBytes,typedesc[StInt[bits]],openArray[byte],Endianness_2"><span class="Identifier">fromBytes</span></a>, <a href="endians2.html#toBytes,StUint[bits],Endianness_2"><span class="Identifier">toBytes</span></a>, <a href="endians2.html#toBytes,StInt[bits],Endianness_2"><span class="Identifier">toBytes</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StUint[bits]],openArray[byte]_2"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StUint[bits]],array[,byte]_2"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#fromBytesLE,typedesc[StInt[bits]],openArray[byte]_2"><span class="Identifier">fromBytesLE</span></a>, <a href="endians2.html#toBytesLE,StUint[bits]_2"><span class="Identifier">toBytesLE</span></a>, <a href="endians2.html#toBytesLE,StInt[bits]_2"><span class="Identifier">toBytesLE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StUint[bits]],openArray[byte]_2"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StUint[bits]],array[,byte]_2"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#fromBytesBE,typedesc[StInt[bits]],openArray[byte]_2"><span class="Identifier">fromBytesBE</span></a>, <a href="endians2.html#toBytesBE,StUint[bits]_2"><span class="Identifier">toBytesBE</span></a>, <a href="endians2.html#toBytesBE,StInt[bits]_2"><span class="Identifier">toBytesBE</span></a>
   </dl>
 </div>
 
@@ -821,7 +827,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2026-10-18 10:31:31 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-14 08:13:03 UTC</small>
       </div>
     </div>
   </div>

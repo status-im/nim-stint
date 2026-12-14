@@ -16,10 +16,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.2.12">
+<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.4.2">
 
 <!-- JS -->
-<script type="text/javascript" src="../dochack.js?v=2.2.12"></script>
+<script type="text/javascript" src="../dochack.js?v=2.4.2"></script>
 </head>
 <body>
   <div class="document" id="documentId">
@@ -31,28 +31,34 @@
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../theindex.html">Index</a></li>
+</ul>
+
+</div>
+
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
+
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
+
     <ul class="simple simple-toc" id="toc-list">
   <li>
   <a class="reference reference-toplevel" href="#6" id="56">Imports</a>
@@ -229,7 +235,7 @@
 
   </div>
   <div class="nine columns" id="content">
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L1" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L1" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
     <div id="tocRoot"></div>
@@ -250,7 +256,7 @@
   <dd>
     
     Signed integer multiplication.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L369" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L369" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L369" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -263,7 +269,7 @@
   <dd>
     
     Addition for multi-precision signed int.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L220" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L220" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L220" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -274,7 +280,7 @@
   <dd>
     
     Addition for multi-precision signed int with an unsigned integer.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L239" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L239" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L239" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -287,7 +293,7 @@
   <dd>
     
     In-place addition for multi-precision signed int with an unsigned integer.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L244" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L244" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L244" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -297,7 +303,7 @@
   <dd>
     
     In-place addition for multi-precision signed int.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L224" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L224" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L224" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -310,7 +316,7 @@
   <dd>
     
     Substraction for multi-precision signed int.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L228" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L228" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L228" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -320,7 +326,7 @@
   <dd>
     
     Two complement negation.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L72" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L72" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L72" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -333,7 +339,7 @@
   <dd>
     
     In-place substraction for multi-precision signed int.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L232" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L232" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L232" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -346,7 +352,7 @@
   <dd>
     
     Signed int <tt class="docutils literal"><span class="pre"><span class="Identifier">less</span> <span class="Identifier">than</span></span></tt> comparison.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L132" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L132" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L132" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -359,7 +365,7 @@
   <dd>
     
     Signed int <tt class="docutils literal"><span class="pre"><span class="Identifier">less</span> <span class="Keyword">or</span> <span class="Identifier">equal</span></span></tt> comparison.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L143" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L143" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L143" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -372,7 +378,7 @@
   <dd>
     
     Signed int <tt class="docutils literal"><span class="pre"><span class="Identifier">equal</span></span></tt> comparison.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L128" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L128" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L128" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -385,7 +391,7 @@
   <dd>
     
     Returns the positive value of StInt.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L65" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L65" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L65" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -398,7 +404,7 @@
   <dd>
     
     <tt class="docutils literal"><span class="pre"><span class="Identifier">Bitwise</span> <span class="Keyword">and</span></span></tt> of numbers a and b.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L172" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L172" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L172" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -411,7 +417,7 @@
   <dd>
     
     Set bit at position <tt class="docutils literal"><span class="pre"><span class="Identifier">k</span></span></tt>: <tt class="docutils literal"><span class="pre"><span class="Identifier">k</span> <span class="Operator">=</span> <span class="FloatNumber">0.</span><span class="Operator">.</span><span class="Identifier">a</span><span class="Operator">.</span><span class="Identifier">bits</span><span class="Operator">-</span><span class="DecNumber">1</span></span></tt>.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L204" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L204" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L204" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -424,7 +430,7 @@
   <dd>
     
     Division operation for multi-precision signed uint.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L289" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L289" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L289" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -438,7 +444,7 @@
   <dd>
     
     Division and remainder operations for multi-precision signed uint The sign of the remainder will follow the sign of left operand.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L333" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L333" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L333" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -451,7 +457,7 @@
   <dd>
     
     Set bit at position <tt class="docutils literal"><span class="pre"><span class="Identifier">k</span></span></tt>: <tt class="docutils literal"><span class="pre"><span class="Identifier">k</span> <span class="Operator">=</span> <span class="FloatNumber">0.</span><span class="Operator">.</span><span class="Identifier">a</span><span class="Operator">.</span><span class="Identifier">bits</span><span class="Operator">-</span><span class="DecNumber">1</span></span></tt>.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L209" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L209" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L209" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -465,7 +471,7 @@
   <dd>
     
     Returns the highest value of StInt.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L98" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L98" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L98" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -478,7 +484,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L236" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L236" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L236" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -491,7 +497,7 @@
   <dd>
     
     Returns true if input is zero, false otherwise.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L152" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L152" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L152" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -504,7 +510,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L39" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L39" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L39" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -517,7 +523,7 @@
   <dd>
     
     Returns true if input is odd, false otherwise.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L147" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L147" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L147" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -530,7 +536,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L125" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L125" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L125" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -543,7 +549,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L43" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L43" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L43" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -556,7 +562,7 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L122" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L122" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L122" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -570,7 +576,7 @@
   <dd>
     
     Returns the lowest value of StInt.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L108" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L108" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L108" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -583,7 +589,7 @@
   <dd>
     
     Remainder operation for multi-precision signed uint. The behavior is similar to Nim's <tt class="docutils literal"><span class="pre"><span class="Keyword">mod</span></span></tt> operator. The sign of the remainder will follow the sign of left operand.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L316" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L316" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L316" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -596,7 +602,7 @@
   <dd>
     
     Two complement negation.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L60" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L60" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L60" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -609,7 +615,7 @@
   <dd>
     
     Two complement negation.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L55" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L55" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L55" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -622,7 +628,7 @@
   <dd>
     
     Bitwise complement of signed integer a, i.e. flips all bits of the input.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L163" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L163" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L163" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -636,7 +642,7 @@
   <dd>
     
     Returns the one of the input type.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L94" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L94" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L94" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -649,7 +655,7 @@
   <dd>
     
     <tt class="docutils literal"><span class="pre"><span class="Identifier">Bitwise</span> <span class="Keyword">or</span></span></tt> of numbers a and b.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L168" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L168" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L168" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -662,7 +668,7 @@
   <dd>
     
     Compute <tt class="docutils literal"><span class="pre"><span class="Identifier">a</span></span></tt> to the power of <tt class="docutils literal"><span class="pre"><span class="Identifier">e</span></span></tt>, <tt class="docutils literal"><span class="pre"><span class="Identifier">e</span></span></tt> must be non-negative.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L259" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L259" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L259" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -673,7 +679,7 @@
   <dd>
     
     Compute <tt class="docutils literal"><span class="pre"><span class="Identifier">x</span></span></tt> to the power of <tt class="docutils literal"><span class="pre"><span class="Identifier">y</span></span></tt>, <tt class="docutils literal"><span class="pre"><span class="Identifier">x</span></span></tt> must be non-negative.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L270" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L270" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L270" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -686,7 +692,7 @@
   <dd>
     
     Set bit at position <tt class="docutils literal"><span class="pre"><span class="Identifier">k</span></span></tt>: <tt class="docutils literal"><span class="pre"><span class="Identifier">k</span> <span class="Operator">=</span> <span class="FloatNumber">0.</span><span class="Operator">.</span><span class="Identifier">a</span><span class="Operator">.</span><span class="Identifier">bits</span><span class="Operator">-</span><span class="DecNumber">1</span></span></tt>.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L199" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L199" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L199" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -699,7 +705,7 @@
   <dd>
     
     Set <tt class="docutils literal"><span class="pre"><span class="Identifier">a</span></span></tt> to 1.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L86" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L86" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L86" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -712,7 +718,7 @@
   <dd>
     
     Set <tt class="docutils literal"><span class="pre"><span class="Identifier">a</span></span></tt> to 0.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L82" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L82" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L82" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -725,7 +731,7 @@
   <dd>
     
     Shift left by k bits.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L195" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L195" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L195" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -738,7 +744,7 @@
   <dd>
     
     Shift right by k bits, arithmetically <tt class="docutils literal"><span class="pre"><span class="Identifier">value</span> <span class="Operator">&lt;</span> <span class="DecNumber">0</span> <span class="Operator">?</span> <span class="Operator">~</span><span class="Punctuation">(</span><span class="Operator">~</span><span class="Identifier">value</span> <span class="Operator">&gt;&gt;</span> <span class="Identifier">amount</span><span class="Punctuation">)</span> <span class="Punctuation">:</span> <span class="Identifier">value</span> <span class="Operator">&gt;&gt;</span> <span class="Identifier">amount</span></span></tt>.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L184" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L184" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L184" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -751,7 +757,7 @@
   <dd>
     
     Get the sign of <tt class="docutils literal"><span class="pre"><span class="Identifier">a</span></span></tt> either -1, 0, or 1.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L31" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L31" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L31" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -764,7 +770,7 @@
   <dd>
     
     <tt class="docutils literal"><span class="pre"><span class="Identifier">Bitwise</span> <span class="Keyword">xor</span></span></tt> of numbers x and y.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L176" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L176" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L176" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -778,7 +784,7 @@
   <dd>
     
     Returns the zero of the input type.
-    <a href="https://github.com/status-im/nim-stint/tree/version-2-2/stint/intops.nim#L90" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-stint/tree/version-2-4/stint/intops.nim#L90" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
 <a href="https://github.com/status-im/nim-stint/edit/devel/stint/intops.nim#L90" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
@@ -801,7 +807,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2026-10-18 10:31:31 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-14 08:13:03 UTC</small>
       </div>
     </div>
   </div>
