@@ -50,17 +50,25 @@ func parity*(a: StUint): int =
   smartFor(i, 1 ..< a.limbs.len):
     result = result xor parity(a.limbs[i])
 
+# No overflow and index checks since we're operating on the number of bits rather
+# than on the integers themselves
+{.push checks: off.}
 func leadingZeros*(a: StUint): int =
   result = 0
 
   # Adjust when we use only part of the word size
-  var extraBits = WordBitWidth * a.limbs.len - a.bits
+  const hasExtraBits = WordBitWidth * a.limbs.len > a.bits
+  when hasExtraBits:
+    var extraBits = WordBitWidth * a.limbs.len - a.bits
 
   for i in countdown(a.limbs.high, 0):
     let zeroCount = a.limbs[i].leadingZeros()
-    if extraBits > 0:
-      result += zeroCount - min(extraBits, WordBitWidth)
-      extraBits -= WordBitWidth
+    when hasExtraBits:
+      if extraBits > 0:
+        result += zeroCount - min(extraBits, WordBitWidth)
+        extraBits -= WordBitWidth
+      else:
+        result += zeroCount
     else:
       result += zeroCount
     if zeroCount != WordBitWidth:
