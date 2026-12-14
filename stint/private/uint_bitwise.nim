@@ -53,26 +53,23 @@ func parity*(a: StUint): int =
 # No overflow and index checks since we're operating on the number of bits rather
 # than on the integers themselves
 {.push checks: off.}
-func leadingZeros*(a: StUint): int =
-  result = 0
+func leadingZeros*(a: StUint): int {.noinit.} =
+  # `limbs.len == ceil(bits / WordBitWidth)`, so the unused bits at the top
+  # of the most significant limb are fewer than one limb wide and can be
+  # removed with a single subtraction.
+  const extraBits = WordBitWidth * a.limbs.len - a.bits
+  result = -extraBits
 
-  # Adjust when we use only part of the word size
-  const hasExtraBits = WordBitWidth * a.limbs.len > a.bits
-  when hasExtraBits:
-    var extraBits = WordBitWidth * a.limbs.len - a.bits
-
+  # Scan down from the most significant limb: every all-zero limb costs a
+  # single test + branch + addition, and the hardware count-leading-zeros
+  # instruction (`lzcnt`/`clz`) is executed exactly once, on the first
+  # non-zero limb.
   for i in countdown(a.limbs.high, 0):
-    let zeroCount = a.limbs[i].leadingZeros()
-    when hasExtraBits:
-      if extraBits > 0:
-        result += zeroCount - min(extraBits, WordBitWidth)
-        extraBits -= WordBitWidth
-      else:
-        result += zeroCount
-    else:
-      result += zeroCount
-    if zeroCount != WordBitWidth:
+    let limb = a.limbs[i]
+    if limb != 0:
+      result += limb.leadingZeros()
       break
+    result += WordBitWidth
 
 func trailingZeros*(a: StUint): int =
   result = 0
