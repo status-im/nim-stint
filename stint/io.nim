@@ -125,7 +125,7 @@ func truncate*(num: StInt, T: typedesc[SomeInteger]): T {.inline.}=
       if n == stint(T.high, num.bits) + 1'u:
         result = low(T)
       else:
-        #result = result or (T(num.limbs[1]) shl WordBitWidth)
+        result = result or (T(n.limbs[1]) shl WordBitWidth)
         result = -result
   else:
     when sizeof(T) > sizeof(Word):

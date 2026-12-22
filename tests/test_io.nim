@@ -382,6 +382,12 @@ suite "Testing input and output procedures":
     expect OverflowDefect:
       chkTruncateStint(low(int64), uint64, "0x8000000000000000", 64)
 
+    # Negative values that need more than 32 bits (#144)
+    chkTruncateStint(-1_000_000_000_000'i64, int64, 64)
+    chkTruncateStint(-1_000_000_000_000'i64, int64, 128)
+    chkTruncateStint(low(int64) + 1, int64, 64)
+    chkTruncateStint(low(int64) + 1, int64, 128)
+
     chkTruncateStint(low(uint8), uint8, 128)
     chkTruncateStint(low(int8), int8, 128)
     chkTruncateStint(high(int8), uint8, 128)

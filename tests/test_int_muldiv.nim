@@ -146,13 +146,9 @@ suite "Testing signed int multiplication implementation":
     let a = -1_000_000.stint(64)
     let b = 1_000_000.stint(64)
 
-    when sizeof(int) == 8:
-      check:
-        truncate(a*b, int64) == -1_000_000_000_000'i64 # need 40 bits
-        truncate(b*a, int64) == -1_000_000_000_000'i64
-    else:
-      discard # TODO https://github.com/status-im/nim-stint/issues/144
-      # TODO truncate fails here
+    check:
+      truncate(a*b, int64) == -1_000_000_000_000'i64 # need 40 bits
+      truncate(b*a, int64) == -1_000_000_000_000'i64
 
   test "Multiplication with result fitting in low half - both negative":
 
